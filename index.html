@@ -1,14 +1,2653 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Leonardo Mattana — Processos, Dados e Automação com IA</title><meta name="description" content="Analista de Processos e Dados em Curitiba: melhoria contínua, automação com Python, SQL, n8n e IA generativa."><style>:root{--fg:#1d1d1f;--mut:#555;--ac:#2563eb;--bg:#fafafa}@media(prefers-color-scheme:dark){:root{--fg:#eee;--mut:#aaa;--ac:#60a5fa;--bg:#111}}
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:48px auto;padding:0 20px;line-height:1.6;color:var(--fg);background:var(--bg)}
-h1{margin-bottom:0}.sub{color:var(--mut);margin-top:4px}a{color:var(--ac)}ul{padding-left:20px}footer{margin-top:48px;color:var(--mut);font-size:.9em}</style></head><body>
-<h1>Leonardo Mattana</h1><p class="sub">Analista de Processos e Dados · Melhoria Contínua · Automação de Processos e IA · Curitiba, PR</p>
-<p>Transformo rotinas manuais em processos padronizados, medidos por indicadores e automatizados com Python, SQL, ETL, APIs e IA generativa (LLMs). Mais de 10 anos entre indústria, consultoria de qualidade (TQM), PCP, logística e operações B2B.</p>
-<h2>Destaques</h2><ul>
-<li><b>Calculadora de Pisos com IA</b>: lê o croqui do vendedor (foto ou desenho) e calcula placas, rampas e layout; substitui 15–20 min de contagem manual por croqui.</li>
-<li><b>Migração de acervo entre nuvens</b>: 112 mil arquivos (648 GB) verificados sem divergência; deduplicação por hash eliminou 374 GB.</li>
-<li><b>Automação de pedidos e ETL financeiro</b>: conferência automática de custo e dashboard diário de contas a pagar e a receber.</li>
-<li><b>IA generativa na Telefônica Vivo</b>: uso de LLM para interpretar logs técnicos, mais treinamentos de IA e engenharia de prompt. Premiado pelos melhores indicadores.</li></ul>
-<h2>Competências</h2><p>BPMN · Lean · Kaizen · PDCA · 5S · Python (Pandas, Scikit-learn) · SQL · ETL · n8n · Google Apps Script · APIs · Web scraping · LLMs (Claude, Gemini, ChatGPT) · AWS · OCI · Dashboards · Gestão de projetos (Kanban, Scrum)</p>
-<h2>Contato</h2><p><a href="mailto:l.z.mattana@gmail.com">l.z.mattana@gmail.com</a> · <a href="https://linkedin.com/in/leonardo-mattana">LinkedIn</a> · <a href="https://github.com/lzmattana">GitHub</a></p>
-<footer><a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a></footer></body></html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mattana Consultoria — Engenharia de Processos, Automação &amp; IA Aplicada</title>
+  <meta name="description" content="Consultoria de engenharia de processos, automação n8n/Python, IA aplicada (RAG, MCP, Agentes), CRM comercial e inteligência B2B em Curitiba." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%230B0D10'/%3E%3Cpath d='M8.5 26V10H12.2L18 19.2L23.8 10H27.5V26H24.1V15.5L18 24.4L11.9 15.5V26H8.5Z' fill='%23E6E9EE'/%3E%3Ccircle cx='18' cy='27.2' r='2.4' fill='%233ECF8E'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --bg-elev: #11151b;
+      --bg-panel: #151a22;
+      --bg-panel-2: #1a212b;
+      --bg-inset: #080a0d;
+      --line: rgba(230, 233, 238, 0.08);
+      --line-strong: rgba(230, 233, 238, 0.16);
+      --text: #e6e9ee;
+      --text-soft: #9aa5b4;
+      --text-dim: #6c7787;
+      --accent: #3ecf8e;
+      --accent-soft: rgba(62, 207, 142, 0.12);
+      --accent-mid: rgba(62, 207, 142, 0.28);
+      --accent-ink: #07130d;
+      --amber: #e8b95a;
+      --amber-soft: rgba(232, 185, 90, 0.12);
+      --danger: #e26d6d;
+      --danger-soft: rgba(226, 109, 109, 0.12);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --font-display: 'Montserrat', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+      --shadow-panel: 0 20px 50px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      --max-w: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(900px 520px at 82% -8%, rgba(62, 207, 142, 0.07), transparent 62%),
+        radial-gradient(700px 440px at 8% 28%, rgba(232, 185, 90, 0.035), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Typography helpers */
+    .eyebrow {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      margin: 0;
+      color: var(--text);
+      letter-spacing: -0.028em;
+      line-height: 1.12;
+    }
+
+    h1 { font-size: clamp(2.25rem, 4.4vw, 3.55rem); font-weight: 800; letter-spacing: -0.035em; }
+    h2 { font-size: clamp(1.65rem, 2.8vw, 2.35rem); font-weight: 700; }
+    h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.015em; }
+
+    p { margin: 0; color: var(--text-soft); }
+    .mono { font-family: var(--font-mono); }
+    .tnum { font-variant-numeric: tabular-nums; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(11, 13, 16, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-top: 3px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      color: var(--text-soft);
+      transition: color 0.18s ease;
+      position: relative;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text);
+    }
+
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -8px;
+      height: 2px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background: #4ee09e;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border-color: var(--line-strong);
+      color: var(--text);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.04);
+      border-color: rgba(230, 233, 238, 0.3);
+    }
+
+    .btn-sm {
+      padding: 8px 13px;
+      font-size: 0.82rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      width: 40px;
+      height: 40px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      inset: 70px 0 0 0;
+      background: rgba(11, 13, 16, 0.98);
+      backdrop-filter: blur(18px);
+      z-index: 55;
+      padding: 28px 24px;
+      flex-direction: column;
+      gap: 14px;
+      border-top: 1px solid var(--line);
+    }
+
+    .mobile-drawer.open { display: flex; }
+
+    .mobile-drawer a {
+      padding: 12px 4px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      border-bottom: 1px solid var(--line);
+      color: var(--text);
+    }
+
+    /* Sections */
+    section {
+      padding: 88px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-of-type { border-bottom: none; }
+
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 44px;
+    }
+
+    .section-head p {
+      margin-top: 14px;
+      font-size: 1.03rem;
+      line-height: 1.65;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 64px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero-lead {
+      margin-top: 20px;
+      font-size: 1.08rem;
+      line-height: 1.68;
+      color: var(--text-soft);
+      max-width: 560px;
+    }
+
+    .hero-lead strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+
+    .hero-principle {
+      margin-top: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      max-width: 540px;
+    }
+
+    .principle-bar {
+      width: 3px;
+      min-height: 40px;
+      background: var(--accent);
+      border-radius: 2px;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .hero-principle p {
+      font-size: 0.9rem;
+      color: var(--text-soft);
+      line-height: 1.55;
+    }
+
+    .hero-principle strong {
+      color: var(--text);
+    }
+
+    /* Interactive Hero Architecture Console */
+    .console-shell {
+      background: linear-gradient(180deg, #141921 0%, #0f1318 100%);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-panel);
+      overflow: hidden;
+    }
+
+    .console-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      background: rgba(8, 10, 13, 0.65);
+      border-bottom: 1px solid var(--line);
+      gap: 12px;
+    }
+
+    .console-dots {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .console-dots span {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: rgba(230, 233, 238, 0.16);
+    }
+
+    .console-title {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-dim);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .console-status {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .console-status::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .console-tabs {
+      display: flex;
+      gap: 2px;
+      padding: 8px 12px 0;
+      border-bottom: 1px solid var(--line);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .console-tabs::-webkit-scrollbar { display: none; }
+
+    .console-tab {
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 8px 10px 10px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-dim);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .console-tab:hover { color: var(--text-soft); }
+
+    .console-tab.active {
+      color: var(--text);
+      border-bottom-color: var(--accent);
+    }
+
+    .console-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .console-flow {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+    }
+
+    .flow-node {
+      padding: 4px 8px;
+      border-radius: 5px;
+      background: var(--bg-inset);
+      border: 1px solid var(--line);
+      color: var(--text-soft);
+      white-space: nowrap;
+    }
+
+    .flow-node.highlight {
+      border-color: var(--accent-mid);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .flow-arrow { color: var(--text-dim); }
+
+    .console-code {
+      background: var(--bg-inset);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 1.58;
+      color: #c8d2e0;
+      overflow-x: auto;
+      margin: 0;
+      min-height: 178px;
+    }
+
+    .tok-k { color: #7db4f5; }
+    .tok-s { color: #3ecf8e; }
+    .tok-n { color: #e8b95a; }
+    .tok-c { color: #667385; }
+
+    .console-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-top: 6px;
+      border-top: 1px solid var(--line);
+      font-size: 12.5px;
+    }
+
+    .console-metric {
+      color: var(--text-soft);
+    }
+
+    .console-metric strong {
+      color: var(--text);
+      font-family: var(--font-mono);
+    }
+
+    /* Hero Metrics Strip */
+    .metrics-strip {
+      margin-top: 52px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .metric-cell {
+      background: var(--bg-elev);
+      padding: 22px 20px;
+    }
+
+    .metric-val {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--text);
+    }
+
+    .metric-val .accent-num { color: var(--accent); }
+
+    .metric-label {
+      margin-top: 6px;
+      font-size: 0.84rem;
+      color: var(--text-soft);
+      line-height: 1.45;
+    }
+
+    .metric-tag {
+      display: inline-block;
+      margin-top: 10px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* Engineering Cycle */
+    .cycle-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 28px;
+      align-items: start;
+    }
+
+    .cycle-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cycle-btn {
+      text-align: left;
+      width: 100%;
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      cursor: pointer;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      transition: background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .cycle-btn:hover {
+      background: var(--bg-panel);
+      border-color: var(--line-strong);
+    }
+
+    .cycle-btn.active {
+      background: var(--bg-panel);
+      border-color: var(--accent-mid);
+    }
+
+    .cycle-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-dim);
+      padding-top: 3px;
+      flex-shrink: 0;
+    }
+
+    .cycle-btn.active .cycle-num { color: var(--accent); }
+
+    .cycle-btn-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .cycle-btn-sub {
+      font-size: 0.86rem;
+      color: var(--text-soft);
+      margin-top: 4px;
+    }
+
+    .cycle-detail {
+      background: linear-gradient(180deg, var(--bg-panel) 0%, var(--bg-elev) 100%);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-panel);
+    }
+
+    .cycle-detail-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .cycle-phase-tag {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .cycle-detail h3 {
+      font-size: 1.38rem;
+      margin-top: 16px;
+    }
+
+    .cycle-detail > p {
+      margin-top: 10px;
+      font-size: 0.96rem;
+      line-height: 1.65;
+    }
+
+    .deliverables-list {
+      margin: 22px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .deliverables-list li {
+      background: var(--bg-inset);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 11px 13px;
+      font-size: 0.86rem;
+      color: var(--text);
+      display: flex;
+      gap: 9px;
+      align-items: flex-start;
+    }
+
+    .deliverables-list li::before {
+      content: "→";
+      font-family: var(--font-mono);
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .cycle-outcome {
+      margin-top: 22px;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-mid);
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .cycle-outcome strong { color: var(--accent); }
+
+    /* Rule Split Strip */
+    .split-rule {
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .rule-box {
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+    }
+
+    .rule-box-label {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--amber);
+      margin-bottom: 8px;
+    }
+
+    .rule-box.det .rule-box-label { color: var(--accent); }
+
+    .rule-box h4 { font-size: 1.05rem; margin-bottom: 8px; }
+    .rule-box p { font-size: 0.9rem; line-height: 1.6; }
+
+    /* Interactive Demo Lab (CRM + Lead Engine) */
+    .lab-tabs {
+      display: inline-flex;
+      background: var(--bg-elev);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      padding: 4px;
+      gap: 4px;
+      margin-bottom: 24px;
+      max-width: 100%;
+      overflow-x: auto;
+    }
+
+    .lab-tab {
+      border: none;
+      background: transparent;
+      padding: 10px 18px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-soft);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .lab-tab.active {
+      background: var(--bg-panel-2);
+      color: var(--text);
+    }
+
+    .lab-panel { display: none; }
+    .lab-panel.active { display: block; }
+
+    /* CRM Interactive Demo */
+    .crm-shell {
+      background: var(--bg-elev);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-panel);
+    }
+
+    .crm-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 14px 18px;
+      background: rgba(8, 10, 13, 0.65);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .crm-filters {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .chip-btn {
+      background: transparent;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 5px 10px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-soft);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .chip-btn:hover { border-color: var(--line-strong); color: var(--text); }
+    .chip-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent-mid);
+      color: var(--accent);
+    }
+
+    .crm-summary {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-soft);
+    }
+
+    .crm-summary strong { color: var(--accent); }
+
+    .crm-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(280px, 0.78fr);
+    }
+
+    .kanban-board {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(170px, 1fr));
+      gap: 12px;
+      padding: 16px;
+      overflow-x: auto;
+      border-right: 1px solid var(--line);
+    }
+
+    .kanban-col {
+      background: var(--bg-inset);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-height: 290px;
+    }
+
+    .kanban-col-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-soft);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .kanban-count {
+      background: var(--bg-panel);
+      padding: 1px 6px;
+      border-radius: 3px;
+      color: var(--text);
+    }
+
+    .deal-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 11px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+      text-align: left;
+      width: 100%;
+    }
+
+    .deal-card:hover { border-color: var(--line-strong); background: var(--bg-panel-2); }
+    .deal-card.selected { border-color: var(--accent); background: var(--bg-panel-2); }
+
+    .deal-name {
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .deal-meta {
+      margin-top: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-soft);
+    }
+
+    .tier-ouro {
+      color: var(--amber);
+      background: var(--amber-soft);
+      padding: 1px 6px;
+      border-radius: 3px;
+      font-size: 10.5px;
+    }
+
+    .deal-source {
+      margin-top: 6px;
+      font-size: 11px;
+      color: var(--text-dim);
+    }
+
+    .crm-inspector {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      background: var(--bg-elev);
+    }
+
+    .inspector-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .inspector-kv {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .kv-box {
+      background: var(--bg-inset);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 9px 10px;
+    }
+
+    .kv-box span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--text-dim);
+      text-transform: uppercase;
+    }
+
+    .kv-box strong {
+      display: block;
+      margin-top: 2px;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .inspector-log {
+      background: var(--bg-inset);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 11px 12px;
+      font-size: 0.82rem;
+      color: var(--text-soft);
+      line-height: 1.5;
+    }
+
+    .inspector-log strong { color: var(--text); }
+
+    /* Lead Engine Demo */
+    .leads-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 20px;
+    }
+
+    .compare-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-panel);
+    }
+
+    .compare-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .toggle-group {
+      display: inline-flex;
+      background: var(--bg-inset);
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      padding: 3px;
+    }
+
+    .toggle-btn {
+      border: none;
+      background: transparent;
+      padding: 6px 11px;
+      border-radius: 4px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-soft);
+      cursor: pointer;
+    }
+
+    .toggle-btn.active {
+      background: var(--bg-panel-2);
+      color: var(--text);
+    }
+
+    .data-table-wrap { overflow-x: auto; }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+    }
+
+    .data-table th {
+      text-align: left;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-dim);
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .data-table td {
+      padding: 10px;
+      border-bottom: 1px solid var(--line);
+      color: var(--text-soft);
+      vertical-align: top;
+    }
+
+    .data-table td strong { color: var(--text); display: block; }
+
+    .status-bad {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--danger);
+      background: var(--danger-soft);
+      padding: 2px 7px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+
+    .status-good {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 7px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+
+    .score-bars {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bar-row {
+      display: grid;
+      grid-template-columns: 155px 1fr 44px;
+      gap: 10px;
+      align-items: center;
+      font-size: 0.8rem;
+    }
+
+    .bar-track {
+      height: 7px;
+      background: var(--bg-inset);
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 4px;
+      transition: width 0.35s ease;
+    }
+
+    .bar-fill.amber { background: var(--amber); }
+
+    .pitch-box {
+      margin-top: 16px;
+      background: var(--bg-inset);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 13px 14px;
+      font-size: 0.84rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .pitch-box-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--amber);
+      margin-bottom: 6px;
+    }
+
+    /* Solutions Catalog */
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .sol-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: border-color 0.18s ease, transform 0.18s ease, background-color 0.18s ease;
+    }
+
+    .sol-card:hover {
+      border-color: var(--line-strong);
+      background: var(--bg-panel);
+      transform: translateY(-2px);
+    }
+
+    .sol-cat {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .sol-card h3 {
+      margin-top: 8px;
+      font-size: 1.05rem;
+      line-height: 1.28;
+    }
+
+    .sol-card p {
+      margin-top: 8px;
+      font-size: 0.88rem;
+      line-height: 1.58;
+    }
+
+    .sol-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-dim);
+    }
+
+    .sol-link {
+      background: transparent;
+      border: none;
+      padding: 0;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .sol-link:hover { color: var(--accent); }
+
+    /* Cases */
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .case-card {
+      background: linear-gradient(180deg, var(--bg-panel) 0%, var(--bg-elev) 100%);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .case-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 12px;
+    }
+
+    .case-sector {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+    }
+
+    .case-kpi {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .case-card h3 { font-size: 1.18rem; }
+
+    .case-points {
+      display: grid;
+      gap: 8px;
+      font-size: 0.89rem;
+      color: var(--text-soft);
+    }
+
+    .case-points div strong { color: var(--text); }
+
+    /* Stack Matrix */
+    .stack-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .stack-col {
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .stack-col h4 {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 12px;
+    }
+
+    .stack-col ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--text-soft);
+    }
+
+    /* Contact & Diagnosis */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .contact-points {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .contact-item {
+      background: var(--bg-elev);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+    }
+
+    .contact-item span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-dim);
+    }
+
+    .contact-item a, .contact-item strong {
+      display: block;
+      margin-top: 3px;
+      font-size: 0.96rem;
+      color: var(--text);
+    }
+
+    .contact-item a:hover { color: var(--accent); }
+
+    .diag-form {
+      background: var(--bg-elev);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-panel);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 14px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .field label {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-soft);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      background: var(--bg-inset);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      padding: 11px 13px;
+      font-size: 0.92rem;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.16s ease;
+    }
+
+    .field select {
+      text-overflow: ellipsis;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .field textarea { min-height: 92px; resize: vertical; }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .form-note {
+      font-size: 0.8rem;
+      color: var(--text-dim);
+      line-height: 1.5;
+    }
+
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 90;
+      background: var(--bg-panel-2);
+      border: 1px solid var(--accent-mid);
+      color: var(--text);
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.86rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* Footer */
+    footer {
+      padding: 36px 0 48px;
+      border-top: 1px solid var(--line);
+      font-size: 0.84rem;
+      color: var(--text-dim);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .cycle-layout,
+      .crm-grid,
+      .leads-layout,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .kanban-board { border-right: none; border-bottom: 1px solid var(--line); }
+      .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .stack-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .metrics-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 760px) {
+      .nav-links,
+      .header-actions .btn-primary {
+        display: none;
+      }
+
+      .menu-toggle { display: inline-flex; }
+
+      section { padding: 64px 0; }
+      .hero { padding: 48px 0 52px; }
+
+      .catalog-grid,
+      .cases-grid,
+      .split-rule,
+      .deliverables-list,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .stack-grid,
+      .metrics-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .bar-row { grid-template-columns: 120px 1fr 38px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Mattana Consultoria — Início">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="0.75" y="0.75" width="34.5" height="34.5" rx="7.25" fill="#12161C" stroke="rgba(230,233,238,0.16)" stroke-width="1.5"/>
+          <path d="M8.5 26V10H12.2L18 19.2L23.8 10H27.5V26H24.1V15.5L18 24.4L11.9 15.5V26H8.5Z" fill="#E6E9EE"/>
+          <circle cx="18" cy="27.2" r="2.2" fill="#3ECF8E"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">mattana</span>
+          <span class="brand-sub">consultoria</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#ciclo">O Ciclo</a>
+        <a href="#laboratorio">CRM &amp; Leads</a>
+        <a href="#solucoes">Soluções</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#stack">Arquitetura</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#diagnostico" class="btn btn-primary btn-sm">Solicitar Diagnóstico</a>
+        <button id="menuToggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="6" x2="17" y2="6"/>
+            <line x1="3" y1="10" x2="17" y2="10"/>
+            <line x1="3" y1="14" x2="17" y2="14"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
+    <a href="#ciclo">O Ciclo de Engenharia</a>
+    <a href="#laboratorio">CRM Comercial &amp; Motor de Leads</a>
+    <a href="#solucoes">Catálogo de Soluções</a>
+    <a href="#resultados">Resultados Medidos</a>
+    <a href="#stack">Stack &amp; Governança</a>
+    <a href="#diagnostico" class="btn btn-primary" style="margin-top: 10px; border-bottom: none;">Solicitar Diagnóstico</a>
+  </div>
+
+  <main id="topo">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow">Curitiba · PR &nbsp;/&nbsp; Engenharia de Processos, Automação &amp; IA</span>
+            <h1>Processos enxutos, automação e IA sob controle matemático.</h1>
+            <p class="hero-lead">
+              Estruturamos a operação da sua empresa do mapeamento ao código em produção:
+              <strong>RAG corporativo, conectores MCP, workflows n8n, CRM comercial, prospecção B2B e motores determinísticos em Python/SQL.</strong>
+            </p>
+
+            <div class="hero-cta">
+              <a href="#diagnostico" class="btn btn-primary">Agendar Diagnóstico Técnico</a>
+              <a href="#laboratorio" class="btn btn-ghost">Testar CRM &amp; Motor ao Vivo</a>
+            </div>
+
+            <div class="hero-principle">
+              <div class="principle-bar" aria-hidden="true"></div>
+              <p>
+                <strong>Nossa regra de arquitetura:</strong> a IA lê documentos, classifica intenções e sintetiza contexto.
+                <strong>Cálculo financeiro, fiscal, estoque e decisão crítica ficam em código determinístico</strong> — auditável, previsível e sem alucinação.
+              </p>
+            </div>
+          </div>
+
+          <!-- LIVE INTERACTIVE ARCHITECTURE CONSOLE -->
+          <div class="console-shell" aria-label="Console interativo de arquitetura em produção">
+            <div class="console-topbar">
+              <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="console-title" id="consoleTitle">mcp://mattana-gateway/erp-financeiro</div>
+              <div class="console-status">produção</div>
+            </div>
+
+            <div class="console-tabs" role="tablist" aria-label="Módulos em operação">
+              <button class="console-tab active" role="tab" aria-selected="true" data-console="mcp">MCP · ERP</button>
+              <button class="console-tab" role="tab" aria-selected="false" data-console="rag">RAG · Playbook</button>
+              <button class="console-tab" role="tab" aria-selected="false" data-console="n8n">n8n · CRM</button>
+              <button class="console-tab" role="tab" aria-selected="false" data-console="nfe">Motor · NF-e</button>
+            </div>
+
+            <div class="console-body">
+              <div class="console-flow" id="consoleFlow"></div>
+              <pre class="console-code" id="consoleCode"></pre>
+              <div class="console-foot">
+                <div class="console-metric" id="consoleMetric"></div>
+                <button id="replayConsole" class="btn btn-ghost btn-sm mono" type="button">Executar simulação</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- REAL MEASURED METRICS STRIP -->
+        <div class="metrics-strip tnum" aria-label="Indicadores medidos em operação real">
+          <div class="metric-cell">
+            <div class="metric-val"><span class="accent-num">89%</span></div>
+            <div class="metric-label">Conciliação automática Pedido × NF-e SEFAZ com ~R$ 10,5 mil em divergências fiscais mapeadas</div>
+            <span class="metric-tag">Medido · Auditoria Fiscal</span>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">112.085</div>
+            <div class="metric-label">Arquivos (647,89 GiB) migrados nuvem-a-nuvem com 0 divergência e −374 GiB em duplicatas</div>
+            <span class="metric-tag">Medido · Cloud Detox</span>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val"><span class="accent-num">49%</span></div>
+            <div class="metric-label">Da receita de 12 meses identificada sem tabela formal de preço em auditoria de ERP e SKUs</div>
+            <span class="metric-tag">Medido · Engenharia &amp; Margem</span>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">60.800 <span class="accent-num">→ 1.057</span></div>
+            <div class="metric-label">CNPJs processados em safra regional até leads OURO limpos de telefones de contabilidade</div>
+            <span class="metric-tag">Medido · Motor B2B</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENGINEERING CYCLE -->
+    <section id="ciclo">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">01 · O Ciclo Completo</span>
+          <h2>Não automatizamos caos. Engenhamos o processo antes do código.</h2>
+          <p>
+            A maioria dos projetos de IA falha porque tenta colar um chatbot em cima de uma operação desorganizada.
+            Combinamos <strong>Engenharia de Processos (Lean / TQM)</strong> com <strong>Engenharia de Software e IA</strong> em um ciclo fechado de ponta a ponta.
+          </p>
+        </div>
+
+        <div class="cycle-layout">
+          <div class="cycle-steps" role="tablist" aria-label="Etapas do ciclo Mattana">
+            <button class="cycle-btn active" data-stage="0" type="button">
+              <span class="cycle-num">01</span>
+              <span>
+                <div class="cycle-btn-title">Engenharia de Processos &amp; Diagnóstico</div>
+                <div class="cycle-btn-sub">Mapeamento de gargalos, POPs e priorização matemática de ROI.</div>
+              </span>
+            </button>
+            <button class="cycle-btn" data-stage="1" type="button">
+              <span class="cycle-num">02</span>
+              <span>
+                <div class="cycle-btn-title">Estruturação de Dados &amp; Integração ERP</div>
+                <div class="cycle-btn-sub">Saneamento de cadastros, PostgreSQL, APIs fiscais e governança.</div>
+              </span>
+            </button>
+            <button class="cycle-btn" data-stage="2" type="button">
+              <span class="cycle-num">03</span>
+              <span>
+                <div class="cycle-btn-title">Camada de IA: RAG, MCP, n8n &amp; Agentes</div>
+                <div class="cycle-btn-sub">Automação inteligente conectada aos sistemas reais sem alucinação.</div>
+              </span>
+            </button>
+            <button class="cycle-btn" data-stage="3" type="button">
+              <span class="cycle-num">04</span>
+              <span>
+                <div class="cycle-btn-title">Sistemas Comerciais, CRM &amp; Operação Assistida</div>
+                <div class="cycle-btn-sub">CRM, prospecção, dashboards executivos, alertas e handover documentado.</div>
+              </span>
+            </button>
+          </div>
+
+          <div class="cycle-detail" id="cycleDetail" aria-live="polite"></div>
+        </div>
+
+        <div class="split-rule">
+          <div class="rule-box">
+            <div class="rule-box-label">Camada Probabilística (IA / LLM / Vision)</div>
+            <h4>Onde a Inteligência Artificial brilha</h4>
+            <p>
+              Transcrição de áudios da equipe em campo, extração de PDFs/fotos/croquis, busca semântica em manuais (RAG),
+              triagem de conversas de WhatsApp e rascunhos de propostas ou resumos executivos.
+            </p>
+          </div>
+          <div class="rule-box det">
+            <div class="rule-box-label">Camada Determinística (Python / SQL / APIs)</div>
+            <h4>Onde o Código Exato manda</h4>
+            <p>
+              Cálculo de margens, impostos e conciliação Pedido × NF-e, bloqueio de descontos fora da política,
+              roteirização matemática de entregas, blacklist de contabilidades e controle de permissões via MCP.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE LAB: CRM + B2B LEAD ENGINE -->
+    <section id="laboratorio">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">02 · Sistemas em Operação (Demonstração Interativa)</span>
+          <h2>Veja a engenharia trabalhando — do lead ao pedido no ERP.</h2>
+          <p>
+            Em vez de promessas genéricas, explore abaixo duas frentes comerciais que já entregamos prontas:
+            nosso <strong>CRM Comercial Omnichannel</strong> integrado a n8n/WhatsApp e o <strong>Motor de Prospecção B2B</strong>.
+          </p>
+        </div>
+
+        <div class="lab-tabs" role="tablist">
+          <button class="lab-tab active" data-lab="crm" type="button">CRM Comercial &amp; WhatsApp IA</button>
+          <button class="lab-tab" data-lab="leads" type="button">Motor de Prospecção B2B (RFB + PNCP)</button>
+        </div>
+
+        <!-- TAB 1: INTERACTIVE CRM DEMO -->
+        <div id="lab-crm" class="lab-panel active">
+          <div class="crm-shell">
+            <div class="crm-toolbar">
+              <div class="crm-filters" id="crmFilters">
+                <button class="chip-btn active" data-source="all" type="button">Todos os canais</button>
+                <button class="chip-btn" data-source="Motor RFB" type="button">Motor RFB</button>
+                <button class="chip-btn" data-source="WhatsApp API" type="button">WhatsApp API</button>
+                <button class="chip-btn" data-source="Licitação PNCP" type="button">Licitação PNCP</button>
+              </div>
+              <div class="crm-summary tnum" id="crmSummary"></div>
+            </div>
+
+            <div class="crm-grid">
+              <div class="kanban-board" id="kanbanBoard"></div>
+              <div class="crm-inspector" id="crmInspector"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: INTERACTIVE B2B LEAD ENGINE DEMO -->
+        <div id="lab-leads" class="lab-panel">
+          <div class="leads-layout">
+            <div class="compare-card">
+              <div class="compare-head">
+                <div>
+                  <h3>Comparativo de Qualidade da Base</h3>
+                  <p style="font-size: 0.85rem; margin-top: 3px;">Mesma região, mesmo CNAE — com e sem o filtro determinístico.</p>
+                </div>
+                <div class="toggle-group">
+                  <button class="toggle-btn" data-compare="raw" type="button">Lista Comum</button>
+                  <button class="toggle-btn active" data-compare="clean" type="button">Motor Mattana</button>
+                </div>
+              </div>
+              <div class="data-table-wrap">
+                <table class="data-table" id="compareTable"></table>
+              </div>
+            </div>
+
+            <div class="compare-card">
+              <div class="compare-head">
+                <div>
+                  <h3>Raio-X do Lead OURO por Segmento</h3>
+                  <p style="font-size: 0.85rem; margin-top: 3px;">Fórmula aberta 0–100 + validação Maps + pitch pronto.</p>
+                </div>
+                <div class="toggle-group" id="nicheSelector">
+                  <button class="toggle-btn active" data-niche="industria" type="button">Indústria</button>
+                  <button class="toggle-btn" data-niche="engenharia" type="button">Condomínios</button>
+                  <button class="toggle-btn" data-niche="saude" type="button">Saúde</button>
+                </div>
+              </div>
+              <div id="nicheDetail"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FULL SOLUTIONS CATALOG -->
+    <section id="solucoes">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">03 · Portfólio de Soluções</span>
+          <h2>Soluções prontas para entrar em produção na sua empresa.</h2>
+          <p>
+            Cada solução abaixo é implantada sob medida para a sua operação — rodando na sua própria infraestrutura ou em servidor dedicado, com documentação completa e sem dependência de caixa-preta.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="catalogFilters" role="tablist" aria-label="Filtrar soluções">
+          <button class="chip-btn active" data-cat="all" type="button">Todas (12)</button>
+          <button class="chip-btn" data-cat="ia" type="button">IA: RAG, MCP &amp; Agentes</button>
+          <button class="chip-btn" data-cat="comercial" type="button">Comercial, CRM &amp; Leads</button>
+          <button class="chip-btn" data-cat="processos" type="button">Engenharia de Processos</button>
+          <button class="chip-btn" data-cat="automacao" type="button">Automação, n8n &amp; Dados</button>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- REAL ANONYMIZED CASES -->
+    <section id="resultados">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">04 · Histórico Comprovado</span>
+          <h2>Engenharia validada em operações reais, não em slides.</h2>
+          <p>
+            Projetos executados em ambiente produtivo com métricas auditadas. Nomes de clientes preservados por confidencialidade contratual.
+          </p>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card">
+            <div class="case-top">
+              <span class="case-sector">Varejo Técnico &amp; Distribuição</span>
+              <span class="case-kpi tnum">89% match · 49% receita mapeada</span>
+            </div>
+            <h3>Conciliação Fiscal Pedido × NF-e &amp; Auditoria de Margem</h3>
+            <div class="case-points">
+              <div><strong>Problema:</strong> Centenas de notas fiscais de fornecedor conferidas manualmente e vendas realizadas sem tabela padronizada no ERP.</div>
+              <div><strong>Engenharia:</strong> Captura automática de XMLs via SEFAZ DF-e + motor Python de cruzamento item a item e saneamento de 12 meses de SKUs.</div>
+              <div><strong>Resultado medido:</strong> 89% de conciliação automática, ~R$ 10,5 mil em divergências fiscais detectadas no 1º ciclo e mapeamento de 49% do faturamento sem preço formal.</div>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-top">
+              <span class="case-sector">Operação Comercial B2B &amp; Campo</span>
+              <span class="case-kpi tnum">60.800 → 1.057 leads OURO</span>
+            </div>
+            <h3>Ecossistema Comercial: Prospecção, Orçamento Mobile &amp; Rotas</h3>
+            <div class="case-points">
+              <div><strong>Problema:</strong> Equipe externa dependendo de listas poluídas, orçamentos manuais lentos e entregas roteirizadas no improviso.</div>
+              <div><strong>Engenharia:</strong> Motor B2B (RFB + PNCP + Google Maps), orçamentador mobile com Vision AI + PDF vetorial e roteirizador matemático (2-opt/OSRM) no WhatsApp.</div>
+              <div><strong>Resultado medido:</strong> 1.057 leads OURO limpos de contabilidade prontos para abordagem, orçamentos padronizados em campo e relatórios diários automáticos de rota.</div>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-top">
+              <span class="case-sector">Diretoria Financeira &amp; Gestão</span>
+              <span class="case-kpi tnum">MCP + PostgreSQL em produção</span>
+            </div>
+            <h3>Painel de Caixa Multiempresa &amp; Conector MCP Corporativo</h3>
+            <div class="case-points">
+              <div><strong>Problema:</strong> Diretoria precisava abrir múltiplos relatórios de ERP, planilhas de cartão e boletos para enxergar o caixa real consolidado.</div>
+              <div><strong>Engenharia:</strong> ETL automatizado do ERP para PostgreSQL + Painel Executivo + Gateway MCP com ferramentas de leitura controlada e conciliação bancária.</div>
+              <div><strong>Resultado medido:</strong> Visibilidade diária de caixa, inadimplência, contas a vencer e títulos em aberto, consultável em segundos via painel ou assistente de IA autorizado.</div>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-top">
+              <span class="case-sector">Infraestrutura &amp; Governança Digital</span>
+              <span class="case-kpi tnum">112.085 arquivos · 0 divergência</span>
+            </div>
+            <h3>Cloud Detox: Migração Auditada &amp; Deduplicação em Nuvem</h3>
+            <div class="case-points">
+              <div><strong>Problema:</strong> Mais de 640 GiB distribuídos em nuvem desorganizada, armazenamento estourado e risco de perda na troca de plataforma.</div>
+              <div><strong>Engenharia:</strong> Pipeline 100% nuvem-para-nuvem com rclone + validação criptográfica por hash (MD5/QuickXorHash) e relatório de auditoria completo.</div>
+              <div><strong>Resultado medido:</strong> 112.085 arquivos (647,89 GiB) migrados sem nenhuma perda e 374 GiB (−37%) economizados ao barrar duplicatas antes da cópia.</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURE & STACK -->
+    <section id="stack">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">05 · Stack &amp; Governança Técnica</span>
+          <h2>Tecnologia de produção, soberania de dados e LGPD.</h2>
+          <p>
+            Construímos com padrões abertos e infraestrutura enxuta. Os dados e o código operam no ambiente da sua empresa — sem aprisionamento tecnológico e sem mensalidades infladas por usuário.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-col">
+            <h4>IA, RAG &amp; Protocolos</h4>
+            <ul>
+              <li>Model Context Protocol (MCP)</li>
+              <li>RAG Híbrido &amp; Busca Vetorial</li>
+              <li>Agentes com Tool-Calling Seguro</li>
+              <li>Vision AI (PDF, OCR, Croquis)</li>
+              <li>Gemini, Claude &amp; OpenAI APIs</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h4>Automação &amp; Engenharia</h4>
+            <ul>
+              <li>n8n Self-Hosted &amp; Webhooks</li>
+              <li>Python (ETL, FastAPI, Pandas)</li>
+              <li>PostgreSQL, SQLite &amp; pgvector</li>
+              <li>SEFAZ DF-e, PNCP &amp; APIs ERP</li>
+              <li>Google Apps Script Serverless</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h4>Comercial, CRM &amp; Processos</h4>
+            <ul>
+              <li>CRM Omnichannel &amp; WhatsApp API</li>
+              <li>Motor de Prospecção B2B (RFB)</li>
+              <li>Lean, TQM &amp; Fábrica de POPs</li>
+              <li>Dashboards Executivos &amp; BI</li>
+              <li>Web Apps Mobile-First &amp; PDFs</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h4>Infraestrutura &amp; Segurança</h4>
+            <ul>
+              <li>Docker, Coolify, AWS &amp; VPS</li>
+              <li>CI/CD &amp; Testes Automatizados</li>
+              <li>Monitoramento &amp; Alertas 24/7</li>
+              <li>LGPD: Cliente como Controlador</li>
+              <li>Runbook &amp; Handover Completo</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIAGNOSIS & CONTACT -->
+    <section id="diagnostico">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">06 · Próximo Passo</span>
+            <h2>Vamos mapear onde sua empresa ganha tempo e margem primeiro.</h2>
+            <p style="margin-top: 14px; font-size: 0.98rem; line-height: 1.65;">
+              Começamos com uma conversa técnica objetiva de 30 minutos para entender seus processos, sistemas atuais e gargalos — e devolvemos um plano claro do que traz retorno mais rápido.
+            </p>
+
+            <div class="contact-points">
+              <div class="contact-item">
+                <span>WhatsApp Direto</span>
+                <a href="https://wa.me/5541920031516" target="_blank" rel="noopener noreferrer">(41) 92003-1516</a>
+              </div>
+              <div class="contact-item">
+                <span>LinkedIn</span>
+                <a href="https://www.linkedin.com/in/leonardo-mattana/" target="_blank" rel="noopener noreferrer">linkedin.com/in/leonardo-mattana</a>
+              </div>
+              <div class="contact-item">
+                <span>Base de Operação</span>
+                <strong>Curitiba · PR — Atendimento remoto em todo o Brasil</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="diag-form" id="diagForm">
+            <div>
+              <h3>Solicitar Diagnóstico Técnico ou Amostra</h3>
+              <p style="font-size: 0.86rem; margin-top: 4px;">Preencha os dados abaixo para gerar seu briefing estruturado e iniciar o atendimento.</p>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="fNome">Seu nome</label>
+                <input id="fNome" type="text" placeholder="Ex.: Carlos Mendes" required />
+              </div>
+              <div class="field">
+                <label for="fEmpresa">Empresa / Segmento</label>
+                <input id="fEmpresa" type="text" placeholder="Ex.: Distribuidora Alfa" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="fFrente">Frente principal</label>
+                <select id="fFrente">
+                  <option value="IA Corporativa (RAG, MCP &amp; Agentes)">IA Corporativa (RAG, MCP &amp; Agentes)</option>
+                  <option value="Automação de Processos &amp; n8n">Automação de Processos &amp; n8n</option>
+                  <option value="CRM Comercial &amp; WhatsApp Integrado">CRM Comercial &amp; WhatsApp Integrado</option>
+                  <option value="Motor de Prospecção B2B (Amostra 20 Leads OURO)">Motor de Prospecção B2B (Amostra 20 Leads)</option>
+                  <option value="Engenharia de Processos &amp; Fábrica de POPs">Engenharia de Processos &amp; Fábrica de POPs</option>
+                  <option value="Auditoria Fiscal, ERP &amp; Painel de Caixa">Auditoria Fiscal, ERP &amp; Painel de Caixa</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fSistema">Sistemas usados hoje (opcional)</label>
+                <input id="fSistema" type="text" placeholder="Ex.: Conta Azul, Bling, WhatsApp, Sheets" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="fDor">Qual processo ou gargalo você quer resolver?</label>
+              <textarea id="fDor" placeholder="Ex.: Precisamos integrar atendimento do WhatsApp ao CRM, automatizar follow-ups e consolidar os indicadores de vendas e caixa."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Enviar Briefing no WhatsApp</button>
+              <button type="button" id="copyBriefBtn" class="btn btn-ghost">Copiar Resumo Técnico</button>
+            </div>
+
+            <p class="form-note">
+              Tratamento de dados em conformidade com a LGPD (Lei 13.709/2018). Nenhuma informação comercial é compartilhada com terceiros.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: var(--text);">Mattana Consultoria</strong> · Engenharia de Processos, Automação &amp; IA Aplicada · Curitiba, PR
+      </div>
+      <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+        <a href="privacidade.html" style="color:var(--text-soft);">Política de Privacidade</a>
+        <a href="termos.html" style="color:var(--text-soft);">Termos de Uso</a>
+        <span class="mono" style="font-size: 11.5px;">A IA lê. O motor decide.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      /* ---------------- 1. HERO INTERACTIVE CONSOLE ---------------- */
+      const consoleScenarios = {
+        mcp: {
+          title: 'mcp://mattana-gateway/erp-financeiro',
+          flow: ['Diretoria / IA', 'MCP Gateway', 'PostgreSQL DW', 'Dado Auditado'],
+          code: `<span class="tok-c">// Ferramenta MCP invocada com permissão somente-leitura</span>
+<span class="tok-k">tool</span>: <span class="tok-s">"financeiro.resumo_caixa_consolidado"</span>
+<span class="tok-k">params</span>: { <span class="tok-k">"cnpjs"</span>: [<span class="tok-s">"matriz"</span>, <span class="tok-s">"filial"</span>], <span class="tok-k">"janela_dias"</span>: <span class="tok-n">15</span> }
+
+<span class="tok-c">// Retorno determinístico do motor SQL (142 ms)</span>
+{
+  <span class="tok-k">"saldo_real_bancario"</span>: <span class="tok-n">284910.40</span>,
+  <span class="tok-k">"a_receber_15d_ajustado"</span>: <span class="tok-n">142300.00</span>,
+  <span class="tok-k">"inadimplencia_ativa"</span>: { <span class="tok-k">"titulos"</span>: <span class="tok-n">7</span>, <span class="tok-k">"total"</span>: <span class="tok-n">18420.00</span> },
+  <span class="tok-k">"fonte"</span>: <span class="tok-s">"erp_etl_sync_07h30"</span>, <span class="tok-k">"alucinacao"</span>: <span class="tok-n">0</span>
+}`,
+          metric: 'Tempo de resposta: <strong>142 ms</strong> · 100% rastreável ao ERP'
+        },
+        rag: {
+          title: 'rag://mattana-knowledge/playbook-comercial',
+          flow: ['Consulta', 'Busca Híbrida', 'Guardrail Regras', 'Citação Exata'],
+          code: `<span class="tok-c">// Pergunta do vendedor técnico em campo</span>
+<span class="tok-k">query</span>: <span class="tok-s">"Qual o prazo de garantia e piso de desconto para lote > 120m²?"</span>
+
+<span class="tok-c">// Recuperação com trava de citação + checagem de contradições</span>
+{
+  <span class="tok-k">"politica_aplicavel"</span>: <span class="tok-s">"Tabela Comercial v4.2 · Seção 3.4"</span>,
+  <span class="tok-k">"desconto_maximo_vendedor"</span>: <span class="tok-s">"5%"</span>,
+  <span class="tok-k">"alcada_gerencia"</span>: <span class="tok-s">"até 8% com aprovação registrada"</span>,
+  <span class="tok-k">"alerta_contradicao"</span>: <span class="tok-s">"Manual 2024 citava 10% — marcado como obsoleto"</span>
+}`,
+          metric: 'Precisão documental: <strong>citação obrigatória</strong> por documento'
+        },
+        n8n: {
+          title: 'n8n://workflow/whatsapp-crm-qualificacao',
+          flow: ['WhatsApp API', 'Enriquec. CNPJ', 'Score OURO', 'Card CRM'],
+          code: `<span class="tok-c">// Execução #4821 · Novo contato comercial recebido</span>
+<span class="tok-k">event</span>: <span class="tok-s">"whatsapp.inbound_message"</span>
+<span class="tok-k">pipeline</span>: [
+  <span class="tok-s">"1. Extração de intenção + CNPJ via LLM (0.8s)"</span>,
+  <span class="tok-s">"2. Validação RFB + verificação duplicidade CRM (OK)"</span>,
+  <span class="tok-s">"3. Score = 86/100 → Tier OURO · dono atribuído"</span>,
+  <span class="tok-s">"4. Régua automática armada: D+2 e D+5 sem resposta"</span>
+]
+<span class="tok-k">status</span>: <span class="tok-s">"card_criado_e_notificado"</span>`,
+          metric: 'SLA de 1ª resposta: <strong>&lt; 15 segundos</strong> · zero lead esquecido'
+        },
+        nfe: {
+          title: 'python://auditoria/conciliacao-pedido-nfe',
+          flow: ['SEFAZ XML', 'Parser Pedidos', 'Motor Python', 'Divergências'],
+          code: `<span class="tok-c">// Cruzamento automático de lote mensal de compras</span>
+<span class="tok-k">lote_xml_sefaz</span>: <span class="tok-n">148</span>, <span class="tok-k">match_automatico</span>: <span class="tok-s">"89.2%"</span>
+
+<span class="tok-k">divergencia_detectada</span>: {
+  <span class="tok-k">"pedido_ref"</span>: <span class="tok-s">"PV-334050"</span>,
+  <span class="tok-k">"tipo"</span>: <span class="tok-s">"diferenca_valor_unitario_x_pedido"</span>,
+  <span class="tok-k">"impacto_lote_auditoria"</span>: <span class="tok-s">"R$ 10.557,00 identificados"</span>,
+  <span class="tok-k">"acao"</span>: <span class="tok-s">"fila_revisao_financeiro_com_evidencia_xml"</span>
+}`,
+          metric: 'Taxa validada em produção: <strong>89%</strong> de conciliação automática'
+        }
+      };
+
+      let activeConsole = 'mcp';
+      const consoleTitle = document.getElementById('consoleTitle');
+      const consoleFlow = document.getElementById('consoleFlow');
+      const consoleCode = document.getElementById('consoleCode');
+      const consoleMetric = document.getElementById('consoleMetric');
+
+      function renderConsole(key, animate) {
+        activeConsole = key;
+        const sc = consoleScenarios[key];
+        consoleTitle.textContent = sc.title;
+        consoleFlow.innerHTML = sc.flow.map((step, i) =>
+          `<span class="flow-node ${i === 1 || i === 2 ? 'highlight' : ''}">${step}</span>${i < sc.flow.length - 1 ? '<span class="flow-arrow">→</span>' : ''}`
+        ).join('');
+        consoleMetric.innerHTML = sc.metric;
+
+        if (animate) {
+          consoleCode.style.opacity = '0.35';
+          setTimeout(() => {
+            consoleCode.innerHTML = sc.code;
+            consoleCode.style.opacity = '1';
+          }, 140);
+        } else {
+          consoleCode.innerHTML = sc.code;
+        }
+      }
+
+      document.querySelectorAll('.console-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.console-tab').forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          renderConsole(btn.dataset.console, true);
+        });
+      });
+
+      document.getElementById('replayConsole').addEventListener('click', () => {
+        renderConsole(activeConsole, true);
+        showToast('Simulação executada com dados de demonstração.');
+      });
+
+      renderConsole('mcp', false);
+
+      /* ---------------- 2. ENGINEERING CYCLE ---------------- */
+      const cycleData = [
+        {
+          phase: 'Etapa 01 · Fundação Operacional',
+          title: 'Engenharia de Processos, Lean & Fábrica de POPs',
+          desc: 'Entramos na rotina real da empresa para mapear onde horas e margem estão vazando. Antes de propor qualquer software, padronizamos o fluxo, eliminamos retrabalho e priorizamos matematicamente o que traz retorno imediato.',
+          items: [
+            'Mapeamento ponta a ponta de fluxos críticos',
+            'POPs padronizados e calendário de rotinas',
+            'Matriz matemática de ROI por automação',
+            'Auditoria de tabelas de preço, SKUs e margem'
+          ],
+          outcome: 'Resultado prático: clareza total dos gargalos e um plano priorizado por retorno financeiro antes de investir em código.'
+        },
+        {
+          phase: 'Etapa 02 · Base Confiável',
+          title: 'Estruturação de Dados, Bancos & Integração com ERP',
+          desc: 'IA em cima de dados sujos apenas acelera erros. Construímos pipelines determinísticos em Python e SQL que conectam seu ERP (Conta Azul, Omie, Bling), SEFAZ e planilhas a uma fonte única de verdade.',
+          items: [
+            'ETL automatizado do ERP para PostgreSQL',
+            'Captura automática de NF-e direto da SEFAZ',
+            'Saneamento de cadastros e deduplicação em nuvem',
+            'Modelagem de indicadores reais de caixa e vendas'
+          ],
+          outcome: 'Resultado prático: números financeiros, fiscais e comerciais confiáveis e atualizados automaticamente todos os dias.'
+        },
+        {
+          phase: 'Etapa 03 · Inteligência Controlada',
+          title: 'RAG Corporativo, Conectores MCP, n8n & Agentes',
+          desc: 'Conectamos modelos de IA diretamente aos dados e processos da empresa com segurança: MCP para consultas ao vivo, RAG sem alucinação para manuais/playbooks e n8n para orquestrar WhatsApp, e-mail e ERP.',
+          items: [
+            'Conector MCP com permissões granulares',
+            'Base RAG com citação obrigatória de fonte',
+            'Fluxos n8n com retry, fila e monitoramento',
+            'Agentes no Telegram/WhatsApp e Vision AI'
+          ],
+          outcome: 'Resultado prático: equipe operando com velocidade 5–10x maior em triagem, orçamento e análise — sem risco de conta errada.'
+        },
+        {
+          phase: 'Etapa 04 · Escala & Autonomia',
+          title: 'CRM Comercial, Portais & Governança Contínua',
+          desc: 'Entregamos interfaces enxutas que o time realmente usa no dia a dia: CRM omnichannel, motor de prospecção B2B, aplicativos mobile de campo e alertas automáticos de saúde dos serviços.',
+          items: [
+            'CRM comercial + régua de follow-up automático',
+            'Motor de prospecção B2B por CNAE e região',
+            'Alertas diários no Telegram/e-mail + Healthchecks',
+            'Documentação completa e handover sem caixa-preta'
+          ],
+          outcome: 'Resultado prático: operação previsível, escalável e 100% sob controle da sua empresa.'
+        }
+      ];
+
+      const cycleDetail = document.getElementById('cycleDetail');
+      function renderCycle(index) {
+        const d = cycleData[index];
+        cycleDetail.innerHTML = `
+          <div class="cycle-detail-head">
+            <span class="cycle-phase-tag">${d.phase}</span>
+            <span class="mono" style="font-size:11.5px; color:var(--text-dim);">Ciclo Mattana · 0${index + 1}/04</span>
+          </div>
+          <h3>${d.title}</h3>
+          <p>${d.desc}</p>
+          <ul class="deliverables-list">
+            ${d.items.map(it => `<li>${it}</li>`).join('')}
+          </ul>
+          <div class="cycle-outcome"><strong>Entrega:</strong> ${d.outcome.replace('Resultado prático: ', '')}</div>
+        `;
+      }
+
+      document.querySelectorAll('.cycle-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.cycle-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderCycle(Number(btn.dataset.stage));
+        });
+      });
+      renderCycle(0);
+
+      /* ---------------- 3. LAB TABS ---------------- */
+      document.querySelectorAll('.lab-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          document.querySelectorAll('.lab-tab').forEach(t => t.classList.remove('active'));
+          document.querySelectorAll('.lab-panel').forEach(p => p.classList.remove('active'));
+          tab.classList.add('active');
+          document.getElementById('lab-' + tab.dataset.lab).classList.add('active');
+        });
+      });
+
+      /* ---------------- 4. INTERACTIVE CRM DEMO ---------------- */
+      const crmStages = ['Entrada', 'Qualificado', 'Proposta', 'Pedido ERP'];
+      const deals = [
+        {
+          id: 'd1',
+          company: 'Metalúrgica Araucária Ltda',
+          contact: 'Roberto S. (Sócio-Diretor)',
+          value: 18500,
+          score: 91,
+          source: 'Motor RFB',
+          stage: 1,
+          nextAction: 'Enviar amostra 20 leads + diagnóstico n8n (amanhã 09h)',
+          aiLog: 'Score 91/100 (OURO). Sem telefone de contabilidade. Validação Maps confirmou sede própria e 42 avaliações. Sócio respondeu positivamente no WhatsApp.'
+        },
+        {
+          id: 'd2',
+          company: 'Clínica Imagem Batel',
+          contact: 'Dra. Patrícia L. (Gestora)',
+          value: 12000,
+          score: 86,
+          source: 'WhatsApp API',
+          stage: 2,
+          nextAction: 'Follow-up D+2 automático armado para proposta CRM + IA',
+          aiLog: 'Entrou via WhatsApp oficial às 14:18. Triagem automática classificou dor em atendimento e retornos de pacientes. Proposta gerada em PDF e registrada no funil.'
+        },
+        {
+          id: 'd3',
+          company: 'Construtora Pinheiros Sul',
+          contact: 'Eng. Marcelo K.',
+          value: 26400,
+          score: 88,
+          source: 'Licitação PNCP',
+          stage: 0,
+          nextAction: 'Disparar pitch personalizado sobre edital ativo no PNCP',
+          aiLog: 'Radar PNCP detectou 3 dispensas compatíveis na RMC esta semana. Contato validado e pronto para abordagem consultiva em 1 clique.'
+        },
+        {
+          id: 'd4',
+          company: 'Distribuidora Paraná Foods',
+          contact: 'Fernanda R. (Financeiro)',
+          value: 22000,
+          score: 94,
+          source: 'Motor RFB',
+          stage: 3,
+          nextAction: 'Sincronizado com ERP · kickoff de conciliação SEFAZ agendado',
+          aiLog: 'Contrato aprovado. Webhook n8n criou cadastro no ERP, gerou cobrança de implantação e abriu workspace dedicado de documentação.'
+        },
+        {
+          id: 'd5',
+          company: 'Grupo Odonto Água Verde',
+          contact: 'Lucas M. (Comercial)',
+          value: 9600,
+          score: 82,
+          source: 'WhatsApp API',
+          stage: 1,
+          nextAction: 'Reunião de 30 min para mapear funil e bots de reativação',
+          aiLog: 'Lead qualificado fora do horário comercial pelo agente de triagem. Agendamento sincronizado automaticamente com a agenda comercial.'
+        }
+      ];
+
+      let crmFilter = 'all';
+      let selectedDealId = 'd1';
+
+      function formatBRL(v) {
+        return v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+      }
+
+      function renderCRM() {
+        const filtered = crmFilter === 'all' ? deals : deals.filter(d => d.source === crmFilter);
+        if (!filtered.some(d => d.id === selectedDealId) && filtered.length) {
+          selectedDealId = filtered[0].id;
+        }
+
+        const totalVal = filtered.reduce((acc, d) => acc + d.value, 0);
+        document.getElementById('crmSummary').innerHTML =
+          `Pipeline visível: <strong>${formatBRL(totalVal)}</strong> · ${filtered.length} oportunidades`;
+
+        const board = document.getElementById('kanbanBoard');
+        board.innerHTML = crmStages.map((stageName, idx) => {
+          const colDeals = filtered.filter(d => d.stage === idx);
+          return `
+            <div class="kanban-col">
+              <div class="kanban-col-head">
+                <span>${stageName}</span>
+                <span class="kanban-count tnum">${colDeals.length}</span>
+              </div>
+              ${colDeals.map(d => `
+                <button type="button" class="deal-card ${d.id === selectedDealId ? 'selected' : ''}" data-deal="${d.id}">
+                  <div class="deal-name">${d.company}</div>
+                  <div class="deal-meta tnum">
+                    <span>${formatBRL(d.value)}</span>
+                    <span class="tier-ouro">OURO ${d.score}</span>
+                  </div>
+                  <div class="deal-source">${d.source}</div>
+                </button>
+              `).join('')}
+            </div>
+          `;
+        }).join('');
+
+        board.querySelectorAll('.deal-card').forEach(card => {
+          card.addEventListener('click', () => {
+            selectedDealId = card.dataset.deal;
+            renderCRM();
+          });
+        });
+
+        const sel = deals.find(d => d.id === selectedDealId);
+        const inspector = document.getElementById('crmInspector');
+        if (!sel) {
+          inspector.innerHTML = '<p>Selecione uma oportunidade no funil.</p>';
+          return;
+        }
+
+        inspector.innerHTML = `
+          <div>
+            <div class="inspector-kicker">Inspetor da Oportunidade</div>
+            <h3 style="margin-top: 6px; font-size: 1.08rem;">${sel.company}</h3>
+            <p style="font-size: 0.84rem; margin-top: 2px;">${sel.contact}</p>
+          </div>
+          <div class="inspector-kv tnum">
+            <div class="kv-box"><span>Etapa Atual</span><strong>${crmStages[sel.stage]}</strong></div>
+            <div class="kv-box"><span>Valor Estimado</span><strong>${formatBRL(sel.value)}</strong></div>
+            <div class="kv-box"><span>Origem</span><strong>${sel.source}</strong></div>
+            <div class="kv-box"><span>Score Motor</span><strong style="color:var(--amber);">${sel.score} / 100</strong></div>
+          </div>
+          <div class="inspector-log">
+            <strong>Contexto IA + Motor:</strong><br/>${sel.aiLog}
+          </div>
+          <div class="inspector-log" style="border-color: var(--accent-mid);">
+            <strong>Próxima Ação Automática:</strong><br/>${sel.nextAction}
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary btn-sm" id="advanceDealBtn" ${sel.stage >= 3 ? 'disabled style="opacity:0.45;cursor:not-allowed;"' : ''}>
+              ${sel.stage >= 3 ? 'Sincronizado no ERP' : 'Avançar Etapa →'}
+            </button>
+            <button type="button" class="btn btn-ghost btn-sm" id="resetDealBtn">Resetar Demo</button>
+          </div>
+        `;
+
+        const advBtn = document.getElementById('advanceDealBtn');
+        if (advBtn && sel.stage < 3) {
+          advBtn.addEventListener('click', () => {
+            sel.stage += 1;
+            renderCRM();
+            showToast(`${sel.company} movida para "${crmStages[sel.stage]}".`);
+          });
+        }
+
+        document.getElementById('resetDealBtn').addEventListener('click', () => {
+          deals[0].stage = 1; deals[1].stage = 2; deals[2].stage = 0; deals[3].stage = 3; deals[4].stage = 1;
+          renderCRM();
+          showToast('Funil de demonstração restaurado.');
+        });
+      }
+
+      document.querySelectorAll('#crmFilters .chip-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#crmFilters .chip-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          crmFilter = btn.dataset.source;
+          renderCRM();
+        });
+      });
+
+      renderCRM();
+
+      /* ---------------- 5. LEAD ENGINE DEMO ---------------- */
+      const compareRows = {
+        raw: [
+          { emp: 'Indústria Alfa Metal', tel: '(41) 3012-4400', note: 'Telefone repetido em 47 CNPJs (contabilidade)', ok: false },
+          { emp: 'Comércio Beta MEI', tel: '(41) 99100-0011', note: 'MEI sem sede comercial / fora do porte', ok: false },
+          { emp: 'Gama Soluções Prediais', tel: 'Sem validação', note: 'CNAE secundário · e-mail fiscal@contador.com', ok: false },
+          { emp: 'Delta Logística Sul', tel: '(41) 3344-1122', note: 'Telefone desatualizado da Receita (2018)', ok: false }
+        ],
+        clean: [
+          { emp: 'Indústria Alfa Metal', tel: '(41) 99814-XXXX · Maps ✓', note: 'Sócio: Marcos T. · Score 92 (OURO) · 4.8★', ok: true },
+          { emp: 'Delta Logística Sul', tel: '(41) 3319-XXXX · WhatsApp ✓', note: 'Sócio: Juliana R. · Score 88 (OURO) · Ativa 9 anos', ok: true },
+          { emp: 'Gama Soluções Prediais', tel: '(41) 99205-XXXX · Site ✓', note: 'Radar PNCP: 2 editais abertos · Score 86 (OURO)', ok: true },
+          { emp: 'Nova Empresa (30 dias)', tel: '(41) 99640-XXXX · Maps ✓', note: 'First-Mover: aberta há 14 dias · Score 84 (OURO)', ok: true }
+        ]
+      };
+
+      function renderCompare(mode) {
+        const rows = compareRows[mode];
+        document.getElementById('compareTable').innerHTML = `
+          <thead>
+            <tr>
+              <th>Empresa</th>
+              <th>Contato</th>
+              <th>Diagnóstico</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map(r => `
+              <tr>
+                <td><strong>${r.emp}</strong></td>
+                <td class="mono" style="font-size:11.5px;">${r.tel}</td>
+                <td><span class="${r.ok ? 'status-good' : 'status-bad'}">${r.note}</span></td>
+              </tr>
+            `).join('')}
+          </tbody>
+        `;
+      }
+
+      document.querySelectorAll('[data-compare]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-compare]').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderCompare(btn.dataset.compare);
+        });
+      });
+      renderCompare('clean');
+
+      const nicheProfiles = {
+        industria: {
+          name: 'Indústria & Distribuição B2B · Curitiba/RMC',
+          score: '92 / 100 · TIER OURO',
+          bars: [
+            { label: 'Porte & Capital Social', pct: 95, amber: false },
+            { label: 'Contato Limpo (Anti-Contab.)', pct: 100, amber: false },
+            { label: 'Presença Validada Maps', pct: 88, amber: false },
+            { label: 'Aderência CNAE / Licitações', pct: 85, amber: true }
+          ],
+          pitch: '"Olá Marcos, nosso motor mapeou 142 distribuidoras e indústrias do seu perfil na RMC sem telefone de contabilidade + 11 licitações abertas esta semana. Separei 20 leads OURO validados no Maps como amostra técnica — posso te enviar a planilha aqui?"'
+        },
+        engenharia: {
+          name: 'Engenharia, Facilities & Condomínios · PR',
+          score: '87 / 100 · TIER OURO',
+          bars: [
+            { label: 'Localização Tier-1 (Batel/AGV)', pct: 92, amber: false },
+            { label: 'Contato Limpo (Anti-Contab.)', pct: 100, amber: false },
+            { label: 'Sinal PNCP / Obras Ativas', pct: 84, amber: true },
+            { label: 'Maturação CNPJ (> 5 anos)', pct: 80, amber: false }
+          ],
+          pitch: '"Olá Eng. Renato, identificamos 38 novos empreendimentos e condomínios em Curitiba/RMC com janela ativa de manutenção e 6 dispensas municipais abertas no PNCP. Preparei uma amostra com 20 contatos decisores validados — quer dar uma olhada?"'
+        },
+        saude: {
+          name: 'Clínicas Médicas, Imagem & Odonto · CWB',
+          score: '89 / 100 · TIER OURO',
+          bars: [
+            { label: 'Avaliações & Tráfego Maps', pct: 94, amber: false },
+            { label: 'Contato Limpo (Anti-Contab.)', pct: 100, amber: false },
+            { label: 'Sócio-Administrador Mapeado', pct: 90, amber: false },
+            { label: 'Potencial Automação/CRM', pct: 86, amber: true }
+          ],
+          pitch: '"Olá Dra. Patrícia, mapeamos clínicas de médio porte em Curitiba com alto volume de buscas no Maps que ainda atendem 100% manual no WhatsApp. Montei um raio-x rápido do fluxo de triagem e retorno de pacientes — posso compartilhar?"'
+        }
+      };
+
+      function renderNiche(key) {
+        const p = nicheProfiles[key];
+        document.getElementById('nicheDetail').innerHTML = `
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; padding-bottom:12px; border-bottom:1px solid var(--line);">
+            <strong style="font-size:0.92rem;">${p.name}</strong>
+            <span class="tier-ouro mono">${p.score}</span>
+          </div>
+          <div class="score-bars tnum">
+            ${p.bars.map(b => `
+              <div class="bar-row">
+                <span style="color:var(--text-soft);">${b.label}</span>
+                <div class="bar-track"><div class="bar-fill ${b.amber ? 'amber' : ''}" style="width:${b.pct}%;"></div></div>
+                <span class="mono" style="text-align:right; color:var(--text);">${b.pct}%</span>
+              </div>
+            `).join('')}
+          </div>
+          <div class="pitch-box">
+            <div class="pitch-box-label">Pitch B2B Gerado com Dados Reais</div>
+            ${p.pitch}
+          </div>
+        `;
+      }
+
+      document.querySelectorAll('#nicheSelector .toggle-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#nicheSelector .toggle-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderNiche(btn.dataset.niche);
+        });
+      });
+      renderNiche('industria');
+
+      /* ---------------- 6. SOLUTIONS CATALOG ---------------- */
+      const solutions = [
+        {
+          cat: 'ia', catLabel: 'IA · MCP & Dados',
+          title: 'Conector MCP Corporativo (ERP & Operações)',
+          desc: 'Expõe caixa, vendas, pedidos, visitas e indicadores do seu banco/ERP para assistentes de IA via Model Context Protocol com permissões controladas e auditoria.',
+          stack: 'MCP · PostgreSQL · Python',
+          interest: 'IA Corporativa (RAG, MCP & Agentes)'
+        },
+        {
+          cat: 'ia', catLabel: 'IA · RAG Verificado',
+          title: 'RAG Corporativo & Playbook Comercial',
+          desc: 'Base de conhecimento treinada nos seus manuais, catálogos e regras comerciais com citação exata da fonte e relatório automático de contradições internas.',
+          stack: 'RAG · Vetorial · Guardrails',
+          interest: 'IA Corporativa (RAG, MCP & Agentes)'
+        },
+        {
+          cat: 'automacao', catLabel: 'Automação · n8n',
+          title: 'Orquestração n8n & Workflows Resilientes',
+          desc: 'Integração ponta a ponta entre WhatsApp, CRM, e-mail, ERP e planilhas com tratamento de erros, filas, alertas e handover documentado.',
+          stack: 'n8n · Webhooks · Docker',
+          interest: 'Automação de Processos & n8n'
+        },
+        {
+          cat: 'ia', catLabel: 'IA · Agentes',
+          title: 'Agentes Operacionais (Telegram & WhatsApp)',
+          desc: 'Assistentes executivos e de campo que recebem áudio, texto ou foto e geram briefings diários, relatórios de obra/visita, follow-ups e alertas automáticos.',
+          stack: 'Apps Script · APIs · Telegram',
+          interest: 'IA Corporativa (RAG, MCP & Agentes)'
+        },
+        {
+          cat: 'comercial', catLabel: 'Comercial · CRM',
+          title: 'CRM Comercial & Atendimento Omnichannel',
+          desc: 'WhatsApp unificado para toda a equipe, distribuição inteligente de leads, funil Kanban, régua de cobrança de orçamentos parados e integração direta ao ERP.',
+          stack: 'CRM · WhatsApp API · n8n',
+          interest: 'CRM Comercial & WhatsApp Integrado'
+        },
+        {
+          cat: 'comercial', catLabel: 'Comercial · Dados B2B',
+          title: 'Motor de Prospecção B2B (RFB + PNCP + Maps)',
+          desc: 'Safras segmentadas por CNAE e município, filtro anti-contabilidade, radar de empresas recém-abertas (30 dias), sócios decisores e monitoramento de licitações.',
+          stack: 'Python · RFB · PNCP · Places',
+          interest: 'Motor de Prospecção B2B (Amostra 20 Leads OURO)'
+        },
+        {
+          cat: 'processos', catLabel: 'Processos · Lean/TQM',
+          title: 'Engenharia de Processos & Fábrica de POPs',
+          desc: 'Mapeamento dos processos críticos da empresa, entrega de POPs padronizados, calendário de rotinas obrigatórias e matriz matemática de priorização de automações.',
+          stack: 'Lean · TQM · POPs · ROI',
+          interest: 'Engenharia de Processos & Fábrica de POPs'
+        },
+        {
+          cat: 'automacao', catLabel: 'Fiscal · Determinístico',
+          title: 'Auditoria & Conciliação Pedido × NF-e SEFAZ',
+          desc: 'Download automático de XMLs via Distribuição DF-e e cruzamento item a item contra pedidos de compra para identificar divergências de preço, quantidade e duplicidades.',
+          stack: 'SEFAZ DF-e · Python · SQL',
+          interest: 'Auditoria Fiscal, ERP & Painel de Caixa'
+        },
+        {
+          cat: 'processos', catLabel: 'Financeiro · BI',
+          title: 'Painel de Caixa Multiempresa & BPO Interno',
+          desc: 'Consolidação automática de múltiplos CNPJs (Conta Azul, Omie, Bling) com previsão real de caixa, triagem de DDA, categorização de fatura e alertas diários à diretoria.',
+          stack: 'ETL · PostgreSQL · BI',
+          interest: 'Auditoria Fiscal, ERP & Painel de Caixa'
+        },
+        {
+          cat: 'comercial', catLabel: 'Campo · Vision AI',
+          title: 'Orçamentador Mobile por Foto & Croqui Técnico',
+          desc: 'Vendedor tira foto de rascunho ou croqui na visita; o sistema valida preços na tabela oficial, trava descontos fora da política e gera PDF timbrado pronto pro WhatsApp.',
+          stack: 'Vision AI · JS · PDF Vetorial',
+          interest: 'CRM Comercial & WhatsApp Integrado'
+        },
+        {
+          cat: 'automacao', catLabel: 'Logística · Otimização',
+          title: 'Roteirização Matemática de Entregas & Frete',
+          desc: 'Calcula rotas ótimas com janelas de horário e prioridades, envia roteiro pronto no WhatsApp do motorista com links de navegação e fecha o frete automaticamente.',
+          stack: 'OSRM · 2-opt/or-opt · API',
+          interest: 'Automação de Processos & n8n'
+        },
+        {
+          cat: 'processos', catLabel: 'Infra & Margem',
+          title: 'Auditoria de Margem ERP & Cloud Detox',
+          desc: 'Saneamento de cadastro de produtos/preços para recuperar margem corroída e migração auditada de nuvem com deduplicação criptográfica e zero perda de arquivos.',
+          stack: 'SQL · rclone · Hash Audit',
+          interest: 'Engenharia de Processos & Fábrica de POPs'
+        }
+      ];
+
+      function renderCatalog(filter) {
+        const list = filter === 'all' ? solutions : solutions.filter(s => s.cat === filter);
+        const grid = document.getElementById('catalogGrid');
+        grid.innerHTML = list.map(s => `
+          <article class="sol-card">
+            <div>
+              <div class="sol-cat">${s.catLabel}</div>
+              <h3>${s.title}</h3>
+              <p>${s.desc}</p>
+            </div>
+            <div class="sol-foot">
+              <span>${s.stack}</span>
+              <button type="button" class="sol-link" data-interest="${s.interest}">Solicitar →</button>
+            </div>
+          </article>
+        `).join('');
+
+        grid.querySelectorAll('.sol-link').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const select = document.getElementById('fFrente');
+            select.value = btn.dataset.interest;
+            document.getElementById('diagnostico').scrollIntoView({ behavior: 'smooth' });
+            showToast(`Interesse pré-selecionado: ${btn.dataset.interest}`);
+          });
+        });
+      }
+
+      document.querySelectorAll('#catalogFilters .chip-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('#catalogFilters .chip-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderCatalog(btn.dataset.cat);
+        });
+      });
+      renderCatalog('all');
+
+      /* ---------------- 7. CONTACT FORM & WHATSAPP BRIEF ---------------- */
+      function buildBriefText() {
+        const nome = document.getElementById('fNome').value.trim() || 'Não informado';
+        const empresa = document.getElementById('fEmpresa').value.trim() || 'Não informada';
+        const frente = document.getElementById('fFrente').value;
+        const sistema = document.getElementById('fSistema').value.trim() || 'A levantar no diagnóstico';
+        const dor = document.getElementById('fDor').value.trim() || 'Gostaria de agendar um diagnóstico técnico inicial.';
+
+        return [
+          'Olá Leo! Vim pelo site da Mattana Consultoria.',
+          '',
+          `• Nome: ${nome}`,
+          `• Empresa/Segmento: ${empresa}`,
+          `• Frente de interesse: ${frente}`,
+          `• Sistemas atuais: ${sistema}`,
+          `• Objetivo/Gargalo: ${dor}`
+        ].join('\n');
+      }
+
+      document.getElementById('diagForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const text = buildBriefText();
+        const url = 'https://wa.me/5541920031516?text=' + encodeURIComponent(text);
+        window.open(url, '_blank', 'noopener,noreferrer');
+        showToast('Briefing montado — abrindo WhatsApp da Mattana.');
+      });
+
+      document.getElementById('copyBriefBtn').addEventListener('click', async () => {
+        const text = buildBriefText();
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast('Resumo técnico copiado para a área de transferência.');
+        } catch {
+          showToast('Preencha e clique em "Enviar Briefing no WhatsApp".');
+        }
+      });
+
+      /* ---------------- 8. MOBILE DRAWER & SCROLLSPY ---------------- */
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileDrawer = document.getElementById('mobileDrawer');
+
+      menuToggle.addEventListener('click', () => {
+        const open = mobileDrawer.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(open));
+        mobileDrawer.setAttribute('aria-hidden', String(!open));
+      });
+
+      mobileDrawer.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => {
+          mobileDrawer.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          mobileDrawer.setAttribute('aria-hidden', 'true');
+        });
+      });
+
+      const navLinks = Array.from(document.querySelectorAll('.nav-links a'));
+      const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+      function updateScrollSpy() {
+        const pos = window.scrollY + 130;
+        let current = '';
+        sections.forEach(sec => {
+          if (sec.offsetTop <= pos) current = '#' + sec.id;
+        });
+        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === current));
+      }
+      window.addEventListener('scroll', updateScrollSpy, { passive: true });
+      updateScrollSpy();
+
+      /* Toast helper */
+      let toastTimer;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove('show'), 3200);
+      }
+    })();
+  </script>
+</body>
+</html>
